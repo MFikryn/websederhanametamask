@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Connect MetaMask</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Connect MetaMask</h1>
+    <p style="color:#64748b; margin-top:-8px;">
+      Connect your wallet to view address, network, and balance
+    </p>
+
+    <button id="connectBtn">Connect Wallet</button>
+
+    <div id="walletInfo">
+      <p><strong>Address:</strong> <span id="address">-</span></p>
+      <p><strong>Network:</strong> <span id="network">-</span></p>
+      <p><strong>Balance:</strong> <span id="balance">-</span></p>
+    </div>
+
+  </div>
+
+  <!-- Ethers.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+  <script src="script.js"></script>
+
+<div id="toast" class="toast"></div>
+</body>
+</html>
